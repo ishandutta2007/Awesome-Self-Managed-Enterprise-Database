@@ -69,74 +69,74 @@ The global enterprise database management system (DBMS) market is estimated at *
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[ClickHouse (ClickHouse/ClickHouse)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse (ClickHouse/ClickHouse)](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Ultra-fast open-source columnar OLAP database complementing operational enterprise databases for real-time analytics.
 
-- **[TiDB (pingcap/tidb)](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+- **[TiDB (pingcap/tidb)](https://github.com/pingcap/tidb)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
   Open-source distributed NewSQL database supporting Hybrid Transactional and Analytical Processing (HTAP) with MySQL compatibility.
 
-- **[SurrealDB (surrealdb/surrealdb)](https://github.com/surrealdb/surrealdb)** [![GitHub stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
+- **[SurrealDB (surrealdb/surrealdb)](https://github.com/surrealdb/surrealdb)** [![GitHub_Stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
   Modern open-source multi-model database written in Rust uniting relational, document, graph, time-series, and vector capabilities in a single engine.
 
-- **[CockroachDB (cockroachdb/cockroach)](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+- **[CockroachDB (cockroachdb/cockroach)](https://github.com/cockroachdb/cockroach)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   Cloud-native distributed SQL database built for global consistency, automated sharding, and multi-region survivability.
 
-- **[MongoDB (mongodb/mongo)](https://github.com/mongodb/mongo)** [![GitHub stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
+- **[MongoDB (mongodb/mongo)](https://github.com/mongodb/mongo)** [![GitHub_Stars](https://img.shields.io/github/stars/mongodb/mongo?style=social&color=white)](https://github.com/mongodb/mongo/stargazers)  
   Source-available document database server supporting replica sets, sharded clusters, rich aggregation pipelines, and ACID multi-document transactions.
 
-- **[Valkey (alkey-io/valkey)](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+- **[Valkey (alkey-io/valkey)](https://github.com/valkey-io/valkey)** [![GitHub_Stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
   Linux Foundation open-source high-performance in-memory key-value datastore (Redis fork) supporting clustering, replication, and persistence for enterprise caching.
 
-- **[TimescaleDB (	imescale/timescaledb)](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+- **[TimescaleDB (	imescale/timescaledb)](https://github.com/timescale/timescaledb)** [![GitHub_Stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
   Open-source time-series and analytics PostgreSQL extension engineered for high-ingest operational workloads and hypertables.
 
-- **[PostgreSQL (postgres/postgres)](https://github.com/postgres/postgres)** [![GitHub stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
+- **[PostgreSQL (postgres/postgres)](https://github.com/postgres/postgres)** [![GitHub_Stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
   The world's most advanced open-source object-relational database system renowned for reliability, ACID compliance, MVCC, JSONB, and rich extensibility.
 
-- **[Vitess (itessio/vitess)](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess (itessio/vitess)](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   CNCF graduated database clustering system for horizontal sharding of MySQL/MariaDB at massive web scale with connection pooling and online schema migrations.
 
 - **[Neo4j Community Edition (
-eo4j/neo4j)](https://github.com/neo4j/neo4j)** [![GitHub stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
+eo4j/neo4j)](https://github.com/neo4j/neo4j)** [![GitHub_Stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
   Enterprise graph database engine for deep relationship traversals, fraud detection, and Cypher querying.
 
-- **[ArangoDB Community (rangodb/arangodb)](https://github.com/arangodb/arangodb)** [![GitHub stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
+- **[ArangoDB Community (rangodb/arangodb)](https://github.com/arangodb/arangodb)** [![GitHub_Stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
   Native multi-model open-source database combining graph, document, and key-value data models with a unified SQL-like query language (AQL).
 
-- **[Citus (citusdata/citus)](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+- **[Citus (citusdata/citus)](https://github.com/citusdata/citus)** [![GitHub_Stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
   Distributed PostgreSQL extension that shards tables and parallelizes SQL queries across clusters for multi-tenant SaaS and real-time analytics.
 
-- **[YugabyteDB (yugabyte/yugabyte-db)](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+- **[YugabyteDB (yugabyte/yugabyte-db)](https://github.com/yugabyte/yugabyte-db)** [![GitHub_Stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
   Open-source distributed SQL database combining PostgreSQL wire compatibility with Raft consensus and multi-region resilience.
 
-- **[Apache Cassandra (pache/cassandra)](https://github.com/apache/cassandra)** [![GitHub stars](https://img.shields.io/github/stars/apache/cassandra?style=social&color=white)](https://github.com/apache/cassandra/stargazers)  
+- **[Apache Cassandra (pache/cassandra)](https://github.com/apache/cassandra)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/cassandra?style=social&color=white)](https://github.com/apache/cassandra/stargazers)  
   Distributed wide-column NoSQL database designed for linear horizontal scalability, masterless architecture, and zero single points of failure.
 
-- **[CloudNativePG (cloudnative-pg/cloudnative-pg)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+- **[CloudNativePG (cloudnative-pg/cloudnative-pg)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
   CNCF sandbox Kubernetes operator managing the full lifecycle of highly available PostgreSQL clusters with automated failover, rolling updates, and S3 PITR backups.
 
-- **[Patroni (patroni/patroni)](https://github.com/patroni/patroni)** [![GitHub stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
+- **[Patroni (patroni/patroni)](https://github.com/patroni/patroni)** [![GitHub_Stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
   Industry-standard open-source template for high-availability PostgreSQL clusters using etcd/Consul/ZooKeeper for automated leader election and failover.
 
-- **[MariaDB Server (MariaDB/server)](https://github.com/MariaDB/server)** [![GitHub stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
+- **[MariaDB Server (MariaDB/server)](https://github.com/MariaDB/server)** [![GitHub_Stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
   Community-developed, enterprise-ready open-source relational database (MySQL fork) featuring Galera synchronous multi-master clustering, ColumnStore, and Temporal Tables.
 
-- **[Apache CouchDB (pache/couchdb)](https://github.com/apache/couchdb)** [![GitHub stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
+- **[Apache CouchDB (pache/couchdb)](https://github.com/apache/couchdb)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
   Open-source document-oriented NoSQL database built around HTTP/JSON APIs, MapReduce views, and fault-tolerant multi-master replication.
 
-- **[Zalando Postgres Operator (zalando/postgres-operator)](https://github.com/zalando/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
+- **[Zalando Postgres Operator (zalando/postgres-operator)](https://github.com/zalando/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
   Battle-tested open-source Kubernetes operator automating Patroni-backed PostgreSQL clusters, connection poolers, and WAL-G continuous backups.
 
-- **[pgBackRest (pgbackrest/pgbackrest)](https://github.com/pgbackrest/pgbackrest)** [![GitHub stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
+- **[pgBackRest (pgbackrest/pgbackrest)](https://github.com/pgbackrest/pgbackrest)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
   Reliable, parallel, encrypted PostgreSQL backup and Point-In-Time Recovery (PITR) across multi-terabyte enterprise databases.
 
-- **[KubeBlocks (pecloud/kubeblocks)](https://github.com/apecloud/kubeblocks)** [![GitHub stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
+- **[KubeBlocks (pecloud/kubeblocks)](https://github.com/apecloud/kubeblocks)** [![GitHub_Stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
   Unified open-source Kubernetes database operator supporting self-managed MySQL, PostgreSQL, Redis, MongoDB, ClickHouse, and Kafka clusters through one declarative API.
 
-- **[Percona Server for MySQL (percona/percona-server)](https://github.com/percona/percona-server)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-server?style=social&color=white)](https://github.com/percona/percona-server/stargazers)  
+- **[Percona Server for MySQL (percona/percona-server)](https://github.com/percona/percona-server)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-server?style=social&color=white)](https://github.com/percona/percona-server/stargazers)  
   Enhanced, drop-in open-source enterprise distribution of MySQL offering hot backups, audit logging, encryption, and thread pooling free of lock-in.
 
-- **[Percona Monitoring and Management (percona/pmm)](https://github.com/percona/pmm)** [![GitHub stars](https://img.shields.io/github/stars/percona/pmm?style=social&color=white)](https://github.com/percona/pmm/stargazers)  
+- **[Percona Monitoring and Management (percona/pmm)](https://github.com/percona/pmm)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/pmm?style=social&color=white)](https://github.com/percona/pmm/stargazers)  
   Comprehensive open-source database observability platform monitoring query analytics, replication lag, and hardware health across MySQL, PostgreSQL, and MongoDB.
 
 ## 📈 Star History
